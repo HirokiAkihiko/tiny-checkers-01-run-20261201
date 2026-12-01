@@ -16,7 +16,7 @@ for s in range(32):
  P[s]=100+6*r+(f in(3,4))*2+(f in(2,5))+(r==0)*8
  K[s]=160+max(0,6-(abs(2*f-7)+abs(2*r-7))//2)
 Z=[(i*2654435761)&4294967295 for i in range(160)]
-B=[0]*32;SD=0;SC=0;H=0;NOD=0;LIM=20000;TT={};W=[None]*64;Y=[[0]*32 for _ in range(32)];U=[]
+B=[0]*32;SD=0;SC=0;H=0;NOD=0;LIM=20000;TT={};W=[None]*64;Y=[[0]*32 for _ in range(32)]
 def V(p,s):return P[s] if p==1 else K[s] if p==2 else -P[31-s] if p==3 else -K[s]
 def nm(s):r=s//4;return "abcdefgh"[(s%4)*2+r%2]+str(r+1)
 def cf(q,pa,out):
